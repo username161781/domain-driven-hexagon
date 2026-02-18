@@ -1,3 +1,7 @@
 branch2 изменение 1
 branch2 изменение 2
 branch2 изменение 3
+branch1 изменение 1
+branch1 изменение 2
+branch1 изменение 3
+
